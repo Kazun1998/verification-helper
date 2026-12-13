@@ -124,6 +124,7 @@ Other judging platforms do not currently publish the test cases in usable forms,
 | `PROBLEM` | specify the URL of the problem to submit | required |
 | `IGNORE` | If this is defined in a file, the verification is skipped. | You can use this in a scope like `#ifdef __clang__` to ignore in a specific environment. |
 | `ERROR` | specify the absolute or relative error to be considered as correct | |
+| `IGNORE_SPACES` | If this is defined, differences in spaces are ignored when comparing outputs (`oj test --ignore-spaces`). | Useful when the expected output lacks the trailing newline. Differences in line breaks between words are not ignored. |
 
 ## Generating Documentation
 

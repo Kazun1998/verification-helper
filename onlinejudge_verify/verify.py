@@ -108,6 +108,8 @@ def verify_file(path: pathlib.Path, *, compilers: List[str], tle: float, jobs: i
             command += ['--judge-command', str(problem.download_checker_binary())]
         if 'ERROR' in attributes:
             command += ['-e', attributes['ERROR']]
+        if 'IGNORE_SPACES' in attributes:
+            command += ['--ignore-spaces']
         if jobs != 1:
             command += ['-j', str(jobs)]
         try:
